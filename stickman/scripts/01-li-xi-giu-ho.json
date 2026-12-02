@@ -1,0 +1,74 @@
+{
+  "id": "01-li-xi-giu-ho",
+  "title": "Lì xì giữ hộ",
+  "format": {"width": 1080, "height": 1920, "fps": 30, "target_seconds": 23},
+  "hook_text": "LÌ XÌ GIỮ HỘ?",
+  "punchline_scene": "s6",
+  "scenes": [
+    {
+      "id": "s1", "t": [0.0, 3.0], "phase": "hook",
+      "setting": "Phòng khách, tường kem, sofa",
+      "shot": "rộng",
+      "visual": "Mẹ chìa tay xin, cười gượng. Bin ôm chặt phong bì đỏ ra sau lưng. Chữ lớn trên đầu: LÌ XÌ GIỮ HỘ?",
+      "lines": [
+        {"who": "me", "text": "Bin, đưa lì xì đây, mẹ giữ hộ cho.", "emotion": "ngọt giả, mắt liếc phong bì",
+         "captions": [{"text": "Bin, đưa lì xì đây,", "hi": "lì xì"}, {"text": "mẹ giữ hộ cho", "hi": "giữ hộ"}]}
+      ]
+    },
+    {
+      "id": "s2", "t": [3.0, 6.2], "phase": "dựng tình huống",
+      "setting": "Như s1", "shot": "cận Bin",
+      "visual": "Bin ngẩng mặt, mắt to, ôm phong bì vào ngực.",
+      "lines": [
+        {"who": "bin", "text": "Mẹ ơi, ngân hàng giữ tiền còn trả lãi cho con.", "emotion": "ngây thơ, nghiêm túc",
+         "captions": [{"text": "Mẹ ơi, ngân hàng", "hi": "ngân hàng"}, {"text": "giữ tiền còn", "hi": "tiền"}, {"text": "trả lãi cho con", "hi": "lãi"}]}
+      ]
+    },
+    {
+      "id": "s3", "t": [6.2, 9.6], "phase": "dựng tình huống",
+      "setting": "Như s1", "shot": "trung, Mẹ khoanh tay",
+      "visual": "Mẹ khoanh tay. Bong bóng suy nghĩ: tờ bài kiểm tra điểm 5 bay ra, dán lên trán Bin.",
+      "lines": [
+        {"who": "me", "text": "Mẹ trả lãi bằng cách không nhắc điểm 5 môn Toán.", "emotion": "nhanh, đắc thắng",
+         "captions": [{"text": "Mẹ trả lãi bằng", "hi": "lãi"}, {"text": "cách không nhắc", "hi": "nhắc"}, {"text": "điểm 5 môn Toán", "hi": "Toán"}]}
+      ]
+    },
+    {
+      "id": "s4", "t": [9.6, 12.8], "phase": "leo thang",
+      "setting": "Góc ghế bố, tờ báo", "shot": "trung, Bố ngồi",
+      "visual": "Bố hạ tờ báo xuống, giơ một ngón tay như giảng bài. Cà vạt lệch.",
+      "lines": [
+        {"who": "bo", "text": "Tiền vào tay mẹ như đường vào nước.", "emotion": "chậm, triết lý, thở dài",
+         "captions": [{"text": "Tiền vào tay mẹ", "hi": "tay mẹ"}, {"text": "như đường vào nước", "hi": "đường"}]}
+      ]
+    },
+    {
+      "id": "s5", "t": [12.8, 15.6], "phase": "leo thang",
+      "setting": "Như s1", "shot": "trung, Mẹ quay sang Bố",
+      "visual": "Mẹ chỉ thẳng vào Bố, búi tóc rung. Bố giấu mặt sau tờ báo.",
+      "lines": [
+        {"who": "me", "text": "Ông im đi! Ông còn giữ được đồng nào đâu!", "emotion": "nóng, gắt",
+         "captions": [{"text": "Ông im đi!", "hi": "im"}, {"text": "Ông còn giữ được", "hi": "giữ"}, {"text": "đồng nào đâu!", "hi": "đồng"}]}
+      ]
+    },
+    {
+      "id": "s6", "t": [15.6, 19.2], "phase": "câu chốt",
+      "setting": "Như s1", "shot": "rộng, Bin đứng giữa",
+      "visual": "Bin giơ tay phát biểu như học sinh. Hai người lớn quay phắt sang nhìn.",
+      "lines": [
+        {"who": "bin", "text": "Mẹ giữ lương bố lâu rồi, bố được lãi mấy phần?", "emotion": "ngây thơ thật lòng",
+         "captions": [{"text": "Mẹ giữ lương bố", "hi": "lương"}, {"text": "lâu rồi, bố được", "hi": "bố"}, {"text": "lãi mấy phần?", "hi": "lãi"}]}
+      ]
+    },
+    {
+      "id": "s7", "t": [19.2, 23.0], "phase": "phản ứng cận mặt",
+      "setting": "Nền trơn", "shot": "cận mặt Bố, cắt nhanh sang Mẹ đỏ mặt",
+      "visual": "Cận Bố, mắt nhìn xa xăm. Cắt sang Mẹ mặt đỏ, mắt tròn, không nói được. Bin cười.",
+      "lines": [
+        {"who": "bo", "text": "Lãi của bố là được ăn cơm.", "emotion": "chậm, cam chịu",
+         "captions": [{"text": "Lãi của bố", "hi": "Lãi"}, {"text": "là được ăn cơm", "hi": "cơm"}]}
+      ]
+    }
+  ],
+  "audio": {"music": "không dùng", "sfx": ["ting nhẹ khi chốt (tự tổng hợp bằng code)"]}
+}

@@ -1,0 +1,25 @@
+{
+  "style": {"head": "tròn, viền đen dày ~10px", "body": "nét đen dày, tay chân que", "bg": "phẳng, màu nhạt"},
+  "characters": {
+    "bo": {
+      "name": "Bố Tâm", "voice_style": "trầm, chậm, ngắt nghỉ như đang suy luận",
+      "outfit": {"shirt": "#2E6BE6", "tie": "xanh đậm, lệch sang trái"},
+      "traits": ["lý sự", "ví von bằng đồ vật"]
+    },
+    "me": {
+      "name": "Mẹ Hà", "voice_style": "nhanh, cao hơn bố, gắt nhưng ấm",
+      "outfit": {"shirt": "#E63946", "hair": "búi tóc trên đỉnh đầu"},
+      "traits": ["thực tế", "nóng nhưng thương"]
+    },
+    "bin": {
+      "name": "Bé Bin", "age": 6, "voice_style": "trẻ con, tròn, hỏi thẳng",
+      "outfit": {"shirt": "#FFC83D", "hair": "một chỏm tóc dựng", "shoes": "dép"},
+      "traits": ["hỏi thẳng", "câu ngây thơ chốt hạ"]
+    },
+    "shipper": {
+      "name": "Shipper (vai phụ, chỉ 1 câu)", "voice_style": "giọng nam trung, tươi",
+      "outfit": {"shirt": "#2BB673", "hat": "mũ lưỡi trai"}
+    }
+  },
+  "mouth": "miệng mở theo biên độ âm lượng của file giọng, 3 mức: đóng / nửa / mở"
+}

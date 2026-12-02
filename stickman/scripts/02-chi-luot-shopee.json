@@ -1,0 +1,76 @@
+{
+  "id": "02-chi-luot-shopee",
+  "title": "Mẹ chỉ lướt Shopee",
+  "format": {"width": 1080, "height": 1920, "fps": 30, "target_seconds": 23},
+  "hook_text": "CHỈ LƯỚT THÔI MÀ",
+  "punchline_scene": "s6",
+  "scenes": [
+    {
+      "id": "s1", "t": [0.0, 3.0], "phase": "hook",
+      "setting": "Phòng khách, sofa", "shot": "rộng",
+      "visual": "Mẹ nằm dài trên sofa, mắt dán vào điện thoại, ngón tay lướt liên tục. Bố đứng khoanh tay. Chữ lớn: CHỈ LƯỚT THÔI MÀ",
+      "lines": [
+        {"who": "bo", "text": "Em lướt Shopee từ sáng tới giờ à?", "emotion": "chậm, nghi ngờ",
+         "captions": [{"text": "Em lướt Shopee", "hi": "Shopee"}, {"text": "từ sáng tới giờ à?", "hi": "sáng"}]}
+      ]
+    },
+    {
+      "id": "s2", "t": [3.0, 5.8], "phase": "dựng tình huống",
+      "setting": "Như s1", "shot": "cận Mẹ",
+      "visual": "Mẹ không rời mắt khỏi điện thoại, đưa một tay lên như thề.",
+      "lines": [
+        {"who": "me", "text": "Em chỉ lướt thôi mà. Không mua gì.", "emotion": "nhanh, vô tội",
+         "captions": [{"text": "Em chỉ lướt thôi mà.", "hi": "lướt"}, {"text": "Không mua gì.", "hi": "Không"}]}
+      ]
+    },
+    {
+      "id": "s3", "t": [5.8, 9.5], "phase": "dựng tình huống",
+      "setting": "Như s1", "shot": "trung, Bố",
+      "visual": "Bố giơ ngón tay, bong bóng suy nghĩ hiện bát phở bốc khói.",
+      "lines": [
+        {"who": "bo", "text": "Lướt mà không mua, như vào quán phở ngửi mùi thôi.", "emotion": "chậm, triết lý",
+         "captions": [{"text": "Lướt mà không mua,", "hi": "không mua"}, {"text": "như vào quán phở", "hi": "phở"}, {"text": "ngửi mùi thôi.", "hi": "ngửi"}]}
+      ]
+    },
+    {
+      "id": "s4", "t": [9.5, 12.5], "phase": "leo thang",
+      "setting": "Như s1", "shot": "trung, Mẹ bật dậy",
+      "visual": "Mẹ bật dậy, giấu điện thoại ra sau lưng, mặt cứng đầu.",
+      "lines": [
+        {"who": "me", "text": "Ừ, em chỉ ngửi thôi! Có bưng đâu!", "emotion": "nóng, chối nhanh",
+         "captions": [{"text": "Ừ, em chỉ ngửi thôi!", "hi": "ngửi"}, {"text": "Có bưng đâu!", "hi": "bưng"}]}
+      ]
+    },
+    {
+      "id": "s5", "t": [12.5, 16.0], "phase": "leo thang",
+      "setting": "Cửa nhà, ngoài hiên", "shot": "rộng, nhìn ra cửa",
+      "visual": "Chuông ding-dong. Shipper đứng sau chồng 12 hộp xếp cao hơn đầu. Mẹ lùi một bước.",
+      "lines": [
+        {"who": "shipper", "text": "Chị ơi, giao hàng!", "emotion": "tươi, to",
+         "captions": [{"text": "Chị ơi, giao hàng!", "hi": "hàng"}]},
+        {"who": "me", "text": "Chắc nhầm nhà... em không mua gì!", "emotion": "luống cuống",
+         "captions": [{"text": "Chắc nhầm nhà...", "hi": "nhầm"}, {"text": "em không mua gì!", "hi": "mua"}]}
+      ],
+      "sfx": ["ding-dong tự tổng hợp"]
+    },
+    {
+      "id": "s6", "t": [16.0, 19.5], "phase": "câu chốt",
+      "setting": "Như s5", "shot": "trung, Bin chỉ đống hộp",
+      "visual": "Bin đứng cạnh chồng hộp, đếm bằng ngón tay, rồi ngước nhìn Mẹ.",
+      "lines": [
+        {"who": "bin", "text": "Mười hai hộp! Mẹ ngửi phở mà bưng cả nồi hả?", "emotion": "ngây thơ, thích thú",
+         "captions": [{"text": "Mười hai hộp!", "hi": "hộp"}, {"text": "Mẹ ngửi phở", "hi": "phở"}, {"text": "mà bưng cả nồi hả?", "hi": "nồi"}]}
+      ]
+    },
+    {
+      "id": "s7", "t": [19.5, 23.0], "phase": "phản ứng cận mặt",
+      "setting": "Nền trơn", "shot": "cận mặt Mẹ, cắt nhanh sang Bố bịt miệng cười",
+      "visual": "Cận Mẹ, mắt nhìn đi chỗ khác, mồ hôi chảy. Cắt sang Bố quay mặt đi, vai rung. Sau lưng, một shipper khác vác thêm hộp tròn.",
+      "lines": [
+        {"who": "me", "text": "Còn cái nồi... mai mới tới.", "emotion": "nhỏ giọng, thú nhận",
+         "captions": [{"text": "Còn cái nồi...", "hi": "nồi"}, {"text": "mai mới tới.", "hi": "mai"}]}
+      ]
+    }
+  ],
+  "audio": {"music": "không dùng", "sfx": ["ding-dong", "ting nhẹ khi chốt (tự tổng hợp bằng code)"]}
+}
